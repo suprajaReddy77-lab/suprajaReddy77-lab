@@ -1,16 +1,45 @@
-## Hi there 👋
+👋 Hi, I'm Supraja Nagesh!
 
-<!--
-**suprajaReddy77-lab/suprajaReddy77-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech 2nd Year Student – Computer Science (AI & ML)
 
-Here are some ideas to get you started:
+💻 Aspiring AI/ML Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning Python Programming
+
+🤖 Passionate About Artificial Intelligence & Machine Learning
+
+🚀 About Me
+
+I am a Computer Science student specializing in AI & ML.
+
+I enjoy learning new technologies.
+
+I am improving my programming and problem-solving skills.
+
+I am looking for internship opportunities to gain practical experience.
+
+💻 Technical Skills
+
+Python (Beginner)
+
+Programming Fundamentals
+
+Artificial Intelligence (Learning)
+
+Machine Learning (Learning)
+
+🎯 My Goals
+
+Develop real-world projects.
+
+Improve my coding skills.
+
+Gain industry experience.
+
+Become a successful AI/ML Engineer.
+
+🤝 Connect With Me
+
+LinkedIn: Add your LinkedIn profile URL here.
+
+GitHub: https://github.com/suprajaReddy77-lab
